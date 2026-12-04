@@ -36,7 +36,16 @@ def main():
     for _ in range(n):
         row = list(map(float,input[ptr:ptr+n+1]))
         ptr += n+1
-
-
+        mat.append(row)
+    res,ans = gauss(mat,n)
+    if res == -1:
+        print(-1)
+    elif res == 0:
+        print(0)
+    else:
+        for idx,val in enumerate(ans):
+            print(f"x{idx+1}={val:.2f}")
+if __name__ == "__main__":
+    main()
 
 
